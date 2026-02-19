@@ -1,0 +1,10 @@
+PyQt6==6.7.1
+playwright==1.50.0
+keyring==25.6.0
+cryptography==44.0.2
+pydantic==2.10.6
+python-slugify==8.0.4
+pyinstaller==6.11.1
+openpyxl==3.1.5
+pillow==11.1.0
+requests==2.32.3
